@@ -2,3 +2,15 @@ Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
 Copyright 2009-2020 Intel Corporation.
 Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
 Copyright 2009-2020 Intel Corporation.
+srun: Job 22872 step creation temporarily disabled, retrying (Requested nodes are busy)
+srun: Step created for StepId=22872.1
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+srun: Job 22872 step creation temporarily disabled, retrying (Requested nodes are busy)
+srun: Step created for StepId=22872.2
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+srun: Job 22872 step creation temporarily disabled, retrying (Requested nodes are busy)
+srun: Step created for StepId=22872.3
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
